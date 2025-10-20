@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang= "en">
+<head>
+    
+    <meta charset= "UTF-8">
+    <meta name= "viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sturm GT </title>
+    
+    <!-- Bootstrap CSS -->
+    <link href= "https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel= "stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <!-- Custom Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+
+            <!-- Mobile Brand Display -->
+            <a class= "navbar-brand sturm-mobile-brand d-lg-none fw-bold text-uppercase" href="#home"> 
+            <span class="sturm-brand-gradient"> STURM GT </span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class= "navbar-toggler" type="button" data-bs-toggle= "collapse" data-bs-target= "#navbarNav" 
+                    aria-controls= "navbarNav" aria-expanded= "false" aria-label= "Toggle navigation">
+                <span class="navbar-toggler-icon"> </span>
+            </button>
+            
+            <!-- Left Side Navigation -->
+            <div class= "collapse navbar-collapse" id= "navbarNav">
+                <ul class= "navbar-nav sturm-nav-left">
+                    <li class= "nav-item">
+                        <a class= "nav-link active" href= "#home"> HOME PAGE </a>
+                        
+                    </li>
+                    
+                    <li class= "nav-item">
+                        <a class= "nav-link" href="#cta"> ABOUT US </a>
+                    
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#excellence"> MODELS </a>
+                        
+                    </li>
+                    
+                
+                <!-- Centered Brand Logo -->
+                <a class= "navbar-brand sturm-brand-center d-none d-lg-block fw-bold text-uppercase" href= "#home">
+                <span class= "sturm-brand-gradient"> STURM GT </span>
+                </a>
+                
+                <!-- Right Side Action Button -->
+                <div class= "navbar-nav sturm-nav-right">
+                    <a href="#newsletter" class="btn btn-danger btn-sm text-uppercase fw-bold px-3"> Explore </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Hero Landing -->
+    <section id= "home" class= "sturm-hero-landing">
+        <div class= "sturm-hero-wrapper">
+            <div class= "sturm-hero-layout">
+                <div class= "sturm-hero-content">
+                    <div class= "sturm-main-text">
+                        <h1 class= "sturm-primary-title"> EXPERIENCE THE THRILL <br> OF PORSCHE PERFORMANCE </h1>
+
+                        <p class= "sturm-hero-description"> Discover the perfect blend of luxury and speed with our latest Porsche models. Elevate your driving experience and embrace the road like never before. </p>
+                        
+                        <div class= "sturm-cta-buttons">
+                            <a href="#newsletter" class="btn btn-danger btn-lg me-3"> Explore </a>
+                            <a href="#excellence" class="btn btn-outline-light btn-lg"> Learn More </a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Excellence Showcase -->
+    <section id= "excellence" class= "sturm-performance-section">
+        <div class= "sturm-showcase-wrapper">
+            <div class= "sturm-section-header">
+                <p class= "sturm-section-label"> EXCELLENCE </p>
+                <h2 class= "sturm-showcase-title"> UNLEASHING THE POWER OF PORSCHE PERFORMANCE </h2>
+                <p class= "sturm-showcase-description"> Porsche cars are engineered for unmatched performance and precision. Experience the thrill of driving with cutting-edge technology and superior craftsmanship. </p>
+            </div>
+            
+            <div class= "sturm-features-grid">
+                <div class= "sturm-feature-item">
+                    <div class= "sturm-showcase-card">
+                        <img src= "first-picture.jpg" class= "sturm-feature-image" alt= "Design Engineering">
+                        <div class= "sturm-card-content">
+                            <h5 class= "sturm-feature-title"> ICONIC DESIGN MEETS INNOVATIVE ENGINEERING </h5>
+                            <p class= "sturm-feature-description"> Every Porsche is a masterpiece of design and function. </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class= "sturm-feature-item">
+                    <div class= "sturm-showcase-card">
+                        <img src= "second-picture.jpg" class= "sturm-feature-image" alt= "Design Engineering">
+                        <div class= "sturm-card-content">
+                            <h5 class= "sturm-feature-title"> INNOVATION THAT DRIVES THE FUTURE OF DRIVING </h5>
+                            <p class= "sturm-feature-description"> Porsche is at the forefront of automotive innovation.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class= "sturm-feature-item">
+                    <div class= "sturm-showcase-card">
+                        <img src= "third-picture.jpg" class="sturm-feature-image" alt= "Design Engineering">
+                        <div class= "sturm-card-content">
+                            <h5 class= "sturm-feature-title"> JOIN THE LEGACY OF PERFORMANCE AND LUXURY </h5>
+                            <p class= "sturm-feature-description"> Become part of a community that values excellence. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class= "sturm-action-buttons">
+                <button class= "sturm-primary-btn"> Explore </button>
+                <button class= "sturm-secondary-btn"> Discover <i class="fas fa-arrow-right ms-2"> </i> 
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id= "cta" class= "sturm-engagement-section">
+        <div class= "sturm-banner-overlay">
+            <div class= "sturm-engagement-wrapper">
+                <div class= "sturm-banner-content">
+                    <h2 class= "sturm-engagement-title"> EXPERIENCE THE THRILL OF PORSCHE </h2>
+                    <p class= "sturm-engagement-subtitle"> Join us for an unforgettable test drive and discover the power of Porsche engineering. </p>
+                    
+                    <form class= "sturm-contact-form">
+                        <div class= "sturm-input-wrapper">
+                            <input type= "email" class= "sturm-email-input" placeholder= "Your Email Here" required>
+                            <button class= "sturm-submit-btn" type= "submit"> Get Started </button>
+                        </div>
+                        
+                        <small class= "sturm-terms-note"> By clicking Get Started, you agree to our Terms and Conditions. </small>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section id="newsletter" class="sturm-newsletter-zone">
+        <div class= "sturm-newsletter-wrapper">
+            <div class= "sturm-newsletter-info">
+                <h3 class= "sturm-newsletter-heading"> Subscribe to updates </h3>
+                <p class= "sturm-newsletter-text"> Stay informed about our latest Porsche offerings. </p>
+            </div>
+            
+            <div class= "sturm-signup-area">
+                <form class= "sturm-newsletter-form">
+                    <div class= "sturm-newsletter-inputs">
+                        <input type= "email" class= "sturm-newsletter-field" placeholder= "Your email here" required>
+                        <button class= "sturm-join-btn" type= "submit"> Join </button>
+                    </div>
+                    
+                    <small class= "sturm-privacy-text"> By subscribing, you accept our Privacy Policy. </small>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Site Footer -->
+    <footer class="sturm-footer">
+  <hr>
+  <div class="container d-flex justify-content-between align-items-center py-3">
+    <!-- Brand -->
+    <div class="footer-brand">
+      <a href="#home" class="footer-logo">STURM <span>GT</span></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-copy">
+      © 2025 Sturm GT. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src= "https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>
